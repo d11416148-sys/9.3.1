@@ -1,0 +1,19 @@
+﻿using System;
+
+public class Test
+{
+	public int mid;
+    public int Final;
+
+		public double GetAvg()
+    {
+	return(mid + Final) / 2.0;
+    }
+}
+{
+	public void SetGrade(int m,int F)
+	{
+	Mid = m
+		Final = F;
+}
+}
